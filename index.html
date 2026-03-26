@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLE BentoBox</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle Checkbox-->
+    <input type="checkbox" id="dark-mode-toggle" aria-label="Toggle dark mode">
+    
+    <!-- Page Wrapper - All content -->
+    <div class="page-wrapper">
+        
+        <!-- Dark Mode Toggle Button -->
+        <div class="dark-mode-wrapper">
+            <label for="dark-mode-toggle" class="dark-mode-label" aria-label="Toggle dark mode">
+                <span class="sun">☀️</span>
+                <span class="moon">🌙</span>
+            </label>
+        </div>
+
+        <!-- Header Section -->
+        <header>
+            <div class="logo">
+                <img src="images/favicon-32x32.png" alt="BentoBox Logo">
+                <h1>FLE BentoBox</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#products">Featured</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="cart-btn" aria-label="View shopping cart">
+                <span>Cart</span>
+                <span class="cart-count">3</span>
+            </button>
+        </header>
+
+        <main>
+            <!--HERO SECTION -->
+            <section class="hero">
+                <div class="hero-bg">
+                    <div class="hero-gradient"></div>
+                    <div class="hero-shape shape-1"></div>
+                    <div class="hero-shape shape-2"></div>
+                    <div class="hero-shape shape-3"></div>
+                </div>
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <span class="hero-badge">Premium Collection</span>
+                        <h2>Curated Products for Modern Living</h2>
+                        <p>Discover our handpicked collection of premium essentials designed to elevate your everyday experience.</p>
+                        <div class="hero-cta-group">
+                            <a href="#products" class="hero-cta">Explore Collection</a>
+                            <a href="#about" class="hero-cta-secondary">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="images/products.jpg" alt="Modern lifestyle products showcase">
+                        <div class="hero-image-glow"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Product Grid Section -->
+            <section class="products" id="products">
+                <h2>Featured Collection</h2>
+                
+                <!-- Bento Grid Container -->
+                <div class="bento-grid">
+                    
+                    <!-- Featured Card (2x2) - Top Left -->
+                    <article class="product-card product-card--featured">
+                        <div class="product-image">
+                            <img src="images/headset.jpg" alt="Premium Wireless Headphones with noise cancellation">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-badge">Best Seller</span>
+                            <h3>SonicPro Wireless Headphones</h3>
+                            <p class="product-description">Immersive sound with 40-hour battery life and active noise cancellation.</p>
+                            <div class="product-meta">
+                                <span class="price">₦418,600</span>
+                                <button class="btn-buy" aria-label="Add SonicPro Wireless Headphones to cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Standard Card - Top Middle -->
+                    <article class="product-card product-card--watch">
+                        <div class="product-image">
+                            <img src="images/watch.jpg" alt="Minimalist smart watch with leather band">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-badge">New</span>
+                            <h3>Chrono Smart Watch</h3>
+                            <p class="product-description">Elegant timepiece with health tracking.</p>
+                            <div class="product-meta">
+                                <span class="price">₦278,600</span>
+                                <button class="btn-buy" aria-label="Add Chrono Smart Watch to cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Standard Card - Top Right -->
+                    <article class="product-card product-card--shades">
+                        <div class="product-image">
+                            <img src="images/glasses.jpg" alt="Designer sunglasses with polarized lenses">
+                        </div>
+                        <div class="product-info">
+                            <h3>Aura Polarized Shades</h3>
+                            <p class="product-description">UV protection with timeless style.</p>
+                            <div class="product-meta">
+                                <span class="price">₦208,600</span>
+                                <button class="btn-buy" aria-label="Add Aura Polarized Shades to cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Wide Card (2x1) - Middle Right -->
+                    <article class="product-card product-card--wide">
+                        <div class="product-image">
+                            <img src="images/shoe.jpg" alt="Premium running sneakers in vibrant red">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-badge">Limited</span>
+                            <h3>Velocity Pro Runners</h3>
+                            <p class="product-description">Engineered for speed and comfort with responsive cushioning technology.</p>
+                            <div class="product-meta">
+                                <span class="price">₦254,000</span>
+                                <button class="btn-buy" aria-label="Add Velocity Pro Runners to cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Standard Card - Bottom Left -->
+                    <article class="product-card product-card--wallet">
+                        <div class="product-image">
+                            <img src="images/perfume.jpg" alt="Chanel Coco Noir">
+                        </div>
+                        <div class="product-info">
+                            <h3>Chanel Coco Noir</h3>
+                            <p class="product-description">Premium Long-Lasting Perfume with 5X Essence</p>
+                            <div class="product-meta">
+                                <span class="price">₦124,000</span>
+                                <button class="btn-buy" aria-label="Add Heritage Leather Wallet to cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Tall Card (1x2) - Bottom Right -->
+                    <article class="product-card product-card--tall">
+                        <div class="product-image">
+                            <img src="images/camera.jpg" alt="Vintage instant camera with film">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-badge">Classic</span>
+                            <h3>RetroSnap Camera</h3>
+                            <p class="product-description">Capture memories instantly.</p>
+                            <div class="product-meta">
+                                <span class="price">₦180,200</span>
+                                <button class="btn-buy" aria-label="Add RetroSnap Camera to cart">Add to Cart</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="about" id="about">
+                <h2>Why FLE BentoBox?</h2>
+                <div class="features">
+                    <article class="feature">
+                        <h3>Premium Quality</h3>
+                        <p>Every product is carefully selected for exceptional craftsmanship.</p>
+                    </article>
+                    <article class="feature">
+                        <h3>Fast Shipping</h3>
+                        <p>Free delivery on orders over ₦50,000. Arrives in 2-3 business days.</p>
+                    </article>
+                    <article class="feature">
+                        <h3>Easy Returns</h3>
+                        <p>30-day hassle-free returns. Your satisfaction is guaranteed.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer id="contact">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/favicon-32x32.png" alt="BentoBox Logo">
+                    <p>Elevating everyday essentials since 2026.</p>
+                </div>
+                <nav class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#products">Shop</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <form>
+                        <label for="email" class="visually-hidden">Email address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 FLE BentoBox. All rights reserved.</p>
+        </footer>
+    </div><!-- /.page-wrapper -->
+</body>
+</html>
